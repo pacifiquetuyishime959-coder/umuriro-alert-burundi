@@ -29,6 +29,9 @@ jobs:
       - name: Télécharger les dépendances
         run: flutter pub get
 
+      - name: Générer l'icône Android de l'application
+        run: dart run flutter_launcher_icons
+
       - name: Compiler l'APK Android
         run: flutter build apk --release
 
